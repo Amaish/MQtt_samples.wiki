@@ -1,0 +1,6 @@
+# **Welcome to MQtt code samples wiki!**
+
+
+MQTT stands for MQ Telemetry Transport. MQTT is a connectivity protocol suitable for machine-to-machine (M2M)/"Internet of Things" (IOT) connections it is like the HTTP for IOT. It is used to publish/subscribe, extremely simple and lightweight messaging protocol, it is ideal for constrained devices and low-bandwidth connections, high-latency or unreliable networks. It is designed to minimize network bandwidth and device resource requirements, it is also structured to ensure reliability and some degree of assurance of delivery.
+
+With these principles MQTT is ideal of the emerging “machine-to-machine” (M2M) or “Internet of Things” world of connected devices, and for mobile applications where bandwidth and battery power are at a premium. MQTT has been used in sensors communicating to a broker via satellite link, over occasional dial-up connections with healthcare providers, and in a range of home automation and small device scenarios. It is also ideal for mobile applications because of its small size, low power usage, minimized data packets, and efficient distribution of information to one or many receivers 
